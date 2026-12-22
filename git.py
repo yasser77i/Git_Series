@@ -1,1 +1,4 @@
-*this i a new file commit
+
+
+
+print("I love git")
